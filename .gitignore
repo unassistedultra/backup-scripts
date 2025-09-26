@@ -1,0 +1,20 @@
+# Ignore backup archives
+*.tar.gz
+*.zip
+*.log
+
+# Ignore sensitive files
+*config*.php
+wp-config.php
+*.key
+*.pem
+
+# Ignore cache and temp files
+cache/
+tmp/
+temp/
+*.tmp
+
+# Ignore system files
+.DS_Store
+Thumbs.db
